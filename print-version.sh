@@ -1,3 +1,3 @@
 #!/bin/sh
-echo "<<<<<Printing node version>>>>>"
+echo "<<<<<Print node version>>>>>"
 node --verison
